@@ -1,5 +1,5 @@
 {
-  "version": "2.1.1",
+  "version": "2.1.2",
   "tools": [
     {
       "id": "work",
@@ -112,9 +112,9 @@
       "category": "Tax",
       "kind": "Desktop",
       "description": "Local US individual tax preparation with documents, Form 1040, schedules and an evidence trail.",
-      "version": "0.1.0-alpha.3",
-      "releaseUrl": "https://github.com/YoraitoAI/yoraito-tax/releases/tag/v0.1.0-alpha.3",
-      "downloadUrl": "https://github.com/YoraitoAI/yoraito-tax/releases/tag/v0.1.0-alpha.3",
+      "version": "0.1.0-alpha.4",
+      "releaseUrl": "https://github.com/YoraitoAI/yoraito-tax/releases/tag/v0.1.0-alpha.4",
+      "downloadUrl": "https://github.com/YoraitoAI/yoraito-tax/releases/tag/v0.1.0-alpha.4",
       "installArgs": {
         "win": [
           "/S"
