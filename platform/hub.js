@@ -11,7 +11,9 @@ function status(tool) {
 
 function card(tool) {
   const unavailable = tool.public === false && !tool.installed;
-  const label = unavailable ? "Not public yet" : tool.installed ? "Open" : tool.bundled ? "Install" : tool.kind === "Workspace" ? "Get YoraitoWork" : tool.kind === "CLI / MCP" ? "Get" : "Get installer";
+  // An installed tool already has Open; its second button opens the release page (what changed, newer builds)
+  // instead of repeating "Open" and silently re-running the installer.
+  const label = unavailable ? "Not public yet" : tool.installed ? "Release page" : tool.bundled ? "Install" : tool.kind === "Workspace" ? "Get YoraitoWork" : tool.kind === "CLI / MCP" ? "Get" : "Get installer";
   // Category and kind can be the same word (YoraitoWork is a Workspace of kind Workspace): show it once.
   const meta = [...new Set([tool.category, tool.kind].filter(Boolean))].join(" · ");
   return `<article class="card">
@@ -21,7 +23,7 @@ function card(tool) {
     <p>${tool.description}</p>
     <div class="actions">
       <button data-open="${tool.id}" ${tool.installed ? "" : "disabled"}>Open</button>
-      <button class="secondary" data-install="${tool.id}" ${unavailable ? "disabled" : ""}>${label}</button>
+      <button class="secondary" ${tool.installed ? `data-release="${tool.id}"` : `data-install="${tool.id}"`} ${unavailable ? "disabled" : ""}>${label}</button>
       ${status(tool)}
     </div>
   </article>`;
@@ -31,13 +33,28 @@ async function render() {
   catalogue = await window.yoraito.tools();
   grid.innerHTML = catalogue.tools.map(card).join("");
   document.getElementById("fine").textContent =
-    `Yoraito Desktop ${catalogue.version}. Modules keep their own data under ~/.yoraito. ` +
-    `Those marked Get install from their release page; nothing is uploaded by this window.`;
+    `Yoraito Desktop ${catalogue.version}. Each tool keeps its own data on this computer (most under ~/.yoraito). ` +
+    `Tools marked "Get installer" download from their release page; nothing is uploaded by this window.`;
 }
+
+// A silent install takes longer than one look: check again until the tool shows as installed (two minutes at most).
+let watch = null;
+function watchInstall(id) {
+  clearInterval(watch);
+  const started = Date.now();
+  watch = setInterval(async () => {
+    await render();
+    const tool = catalogue.tools.find((item) => item.id === id);
+    if ((tool && tool.installed) || Date.now() - started > 120000) clearInterval(watch);
+  }, 3000);
+}
+// Back from an installer or a browser download: show what is installed now.
+window.addEventListener("focus", () => { render(); });
 
 grid.addEventListener("click", async (event) => {
   const open = event.target.closest("[data-open]");
   const install = event.target.closest("[data-install]");
+  const release = event.target.closest("[data-release]");
   if (open) {
     const result = await window.yoraito.open(open.dataset.open);
     if (!result.ok) await window.yoraito.install(open.dataset.open);
@@ -45,6 +62,12 @@ grid.addEventListener("click", async (event) => {
   if (install) {
     await window.yoraito.install(install.dataset.install);
     setTimeout(render, 1200);
+    watchInstall(install.dataset.install);
+  }
+  if (release) {
+    const tool = catalogue.tools.find((item) => item.id === release.dataset.release);
+    const url = tool && (tool.releaseUrl || tool.downloadUrl);
+    if (url) await window.yoraito.openExternal(url);
   }
 });
 
