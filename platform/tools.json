@@ -1,5 +1,5 @@
 {
-  "version": "2.1.4",
+  "version": "2.1.5",
   "tools": [
     {
       "id": "work",
@@ -88,9 +88,9 @@
       "category": "Reporting",
       "kind": "Desktop",
       "description": "KPIs, budget variance, statements, scorecard, MIS pack and review/sign-off from a trial balance.",
-      "version": "0.1.0-alpha.2",
-      "releaseUrl": "https://github.com/YoraitoAI/yoraito-reporting/releases/tag/v0.1.0-alpha.2",
-      "downloadUrl": "https://github.com/YoraitoAI/yoraito-reporting/releases/tag/v0.1.0-alpha.2",
+      "version": "0.1.0-alpha.3",
+      "releaseUrl": "https://github.com/YoraitoAI/yoraito-reporting/releases/tag/v0.1.0-alpha.3",
+      "downloadUrl": "https://github.com/YoraitoAI/yoraito-reporting/releases/tag/v0.1.0-alpha.3",
       "installArgs": {
         "win": [
           "/S"
@@ -113,9 +113,9 @@
       "category": "Tax",
       "kind": "Desktop",
       "description": "Local US individual tax preparation with documents, Form 1040, schedules and an evidence trail.",
-      "version": "0.1.0-alpha.4",
-      "releaseUrl": "https://github.com/YoraitoAI/yoraito-tax/releases/tag/v0.1.0-alpha.4",
-      "downloadUrl": "https://github.com/YoraitoAI/yoraito-tax/releases/tag/v0.1.0-alpha.4",
+      "version": "0.1.0-alpha.5",
+      "releaseUrl": "https://github.com/YoraitoAI/yoraito-tax/releases/tag/v0.1.0-alpha.5",
+      "downloadUrl": "https://github.com/YoraitoAI/yoraito-tax/releases/tag/v0.1.0-alpha.5",
       "installArgs": {
         "win": [
           "/S"
@@ -138,9 +138,9 @@
       "category": "Close",
       "kind": "Desktop",
       "description": "Match GL, bank, subledger and processor files; review exceptions and export an Excel reconciliation.",
-      "version": "0.1.0-alpha.3",
-      "releaseUrl": "https://github.com/YoraitoAI/yoraito-recon/releases/tag/v0.1.0-alpha.3",
-      "downloadUrl": "https://github.com/YoraitoAI/yoraito-recon/releases/tag/v0.1.0-alpha.3",
+      "version": "0.1.0-alpha.4",
+      "releaseUrl": "https://github.com/YoraitoAI/yoraito-recon/releases/tag/v0.1.0-alpha.4",
+      "downloadUrl": "https://github.com/YoraitoAI/yoraito-recon/releases/tag/v0.1.0-alpha.4",
       "installArgs": {
         "win": [
           "/S"
@@ -163,9 +163,9 @@
       "category": "Equity",
       "kind": "Desktop",
       "description": "Equity, grants, vesting, SAFEs, rounds, 409A and compliance checks on this computer.",
-      "version": "0.1.0-alpha.4",
-      "releaseUrl": "https://github.com/YoraitoAI/yoraito-captable/releases/tag/v0.1.0-alpha.4",
-      "downloadUrl": "https://github.com/YoraitoAI/yoraito-captable/releases/tag/v0.1.0-alpha.4",
+      "version": "0.1.0-alpha.5",
+      "releaseUrl": "https://github.com/YoraitoAI/yoraito-captable/releases/tag/v0.1.0-alpha.5",
+      "downloadUrl": "https://github.com/YoraitoAI/yoraito-captable/releases/tag/v0.1.0-alpha.5",
       "installArgs": {
         "win": [
           "/S"
@@ -206,9 +206,9 @@
       "category": "Spend",
       "kind": "Desktop",
       "description": "Receipt capture with local OCR, approval chains, reimbursements, budgets and expense reports.",
-      "version": "0.1.0-alpha.4",
-      "releaseUrl": "https://github.com/YoraitoAI/yoraito-expenses/releases/tag/v0.1.0-alpha.4",
-      "downloadUrl": "https://github.com/YoraitoAI/yoraito-expenses/releases/tag/v0.1.0-alpha.4",
+      "version": "0.1.0-alpha.5",
+      "releaseUrl": "https://github.com/YoraitoAI/yoraito-expenses/releases/tag/v0.1.0-alpha.5",
+      "downloadUrl": "https://github.com/YoraitoAI/yoraito-expenses/releases/tag/v0.1.0-alpha.5",
       "installArgs": {
         "win": [
           "/S"
