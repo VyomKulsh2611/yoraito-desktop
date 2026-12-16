@@ -1,5 +1,5 @@
 {
-  "version": "2.1.3",
+  "version": "2.1.4",
   "tools": [
     {
       "id": "work",
@@ -7,9 +7,9 @@
       "category": "Workspace",
       "kind": "Workspace",
       "description": "The free finance agent workspace: files, flows, approvals and evidence in one local app.",
-      "version": "0.1.0-alpha.4",
-      "releaseUrl": "https://github.com/YoraitoAI/yoraitowork/releases/tag/work-v0.1.0-alpha.4",
-      "downloadUrl": "https://github.com/YoraitoAI/yoraitowork/releases/tag/work-v0.1.0-alpha.4",
+      "version": "0.1.0-alpha.5",
+      "releaseUrl": "https://github.com/YoraitoAI/yoraitowork/releases/tag/work-v0.1.0-alpha.5",
+      "downloadUrl": "https://github.com/YoraitoAI/yoraitowork/releases/tag/work-v0.1.0-alpha.5",
       "installArgs": {
         "win": [],
         "mac": []
@@ -163,9 +163,9 @@
       "category": "Equity",
       "kind": "Desktop",
       "description": "Equity, grants, vesting, SAFEs, rounds, 409A and compliance checks on this computer.",
-      "version": "0.1.0-alpha.3",
-      "releaseUrl": "https://github.com/YoraitoAI/yoraito-captable/releases/tag/v0.1.0-alpha.3",
-      "downloadUrl": "https://github.com/YoraitoAI/yoraito-captable/releases/tag/v0.1.0-alpha.3",
+      "version": "0.1.0-alpha.4",
+      "releaseUrl": "https://github.com/YoraitoAI/yoraito-captable/releases/tag/v0.1.0-alpha.4",
+      "downloadUrl": "https://github.com/YoraitoAI/yoraito-captable/releases/tag/v0.1.0-alpha.4",
       "installArgs": {
         "win": [
           "/S"
