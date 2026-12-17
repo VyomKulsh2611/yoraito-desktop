@@ -1,5 +1,5 @@
 {
-  "version": "2.1.9",
+  "version": "2.1.10",
   "tools": [
     {
       "id": "work",
@@ -7,9 +7,9 @@
       "category": "Workspace",
       "kind": "Workspace",
       "description": "The free finance agent workspace: files, flows, approvals and evidence in one local app.",
-      "version": "0.1.0-alpha.6",
-      "releaseUrl": "https://github.com/YoraitoAI/yoraito-work/releases/tag/work-v0.1.0-alpha.6",
-      "downloadUrl": "https://github.com/YoraitoAI/yoraito-work/releases/tag/work-v0.1.0-alpha.6",
+      "version": "0.1.0-alpha.7",
+      "releaseUrl": "https://github.com/YoraitoAI/yoraitowork/releases/tag/work-v0.1.0-alpha.7",
+      "downloadUrl": "https://github.com/YoraitoAI/yoraitowork/releases/tag/work-v0.1.0-alpha.7",
       "installArgs": {
         "win": [],
         "mac": []
