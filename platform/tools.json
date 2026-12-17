@@ -1,5 +1,5 @@
 {
-  "version": "2.1.10",
+  "version": "2.1.11",
   "tools": [
     {
       "id": "work",
@@ -31,9 +31,9 @@
       "category": "Models",
       "kind": "Desktop",
       "description": "Compare two Excel or CSV models: cells, formulas, structure and downstream impact.",
-      "version": "0.1.0-alpha.2",
-      "releaseUrl": "https://github.com/YoraitoAI/yoraito-model-diff/releases/tag/v0.1.0-alpha.2",
-      "downloadUrl": "https://github.com/YoraitoAI/yoraito-model-diff/releases/tag/v0.1.0-alpha.2",
+      "version": "0.1.0-alpha.3",
+      "releaseUrl": "https://github.com/YoraitoAI/yoraito-model-diff/releases/tag/v0.1.0-alpha.3",
+      "downloadUrl": "https://github.com/YoraitoAI/yoraito-model-diff/releases/tag/v0.1.0-alpha.3",
       "installers": {
         "win": "Yoraito-Setup-0.1.0-alpha.2.exe"
       },
